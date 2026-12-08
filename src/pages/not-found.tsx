@@ -1,21 +1,19 @@
-import { Card, CardContent } from "../components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import { Link } from "wouter";
+import { SectionHeading } from "../components/SectionHeading";
+import monogram from "../media/monogram.svg";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
-          </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
-          </p>
-        </CardContent>
-      </Card>
-    </div>
+    <main className="not-found-page">
+      <div className="shell">
+        <div className="not-found-card">
+          <img src={monogram} width="46" height="32" alt="" />
+          <SectionHeading as="h1">Page not found</SectionHeading>
+          <p>The address may have changed. You can find my projects and contact details on the portfolio homepage.</p>
+          <Link href="/" className="button button-primary"><ArrowLeft size={17} aria-hidden="true" /> Back to portfolio</Link>
+        </div>
+      </div>
+    </main>
   );
 }

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "tracehorizon",
+    "title": "TraceHorizon",
+    "category": "Digital forensics",
+    "description": "A stateless forensic workbench for triaging files, packet captures, and metadata in one interface.",
+    "stack": ["JavaScript", "Kali Linux", "PCAP"],
+    "artwork": "signal",
+    "published": true,
+    "image": "tracehorizon-dashboard.webp",
+    "imageAlt": "TraceHorizon dashboard with file, network, and metadata analysis tools",
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/TraceHorizon", "type": "source" }
+    ]
+  },
+  {
+    "id": "mora",
+    "title": "MORA",
+    "category": "Full-stack development",
+    "description": "A movie discovery demo with AI recommendations, a streaming-style catalogue, and embedded YouTube trailers.",
+    "stack": ["React", "Go", "Gin", "MongoDB"],
+    "artwork": "frames",
+    "published": true,
+    "image": "mora-home.webp",
+    "imageAlt": "MORA movie catalogue showing its browsing interface",
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/MORA-moviestreaming", "type": "source" }
+    ]
+  },
+  {
+    "id": "poster-theory",
+    "title": "Poster Theory",
+    "category": "Freelance e-commerce",
+    "description": "A freelance storefront for curated posters, custom prints, and online orders.",
+    "stack": ["React", "TypeScript", "Express", "Razorpay"],
+    "artwork": "dashboard",
+    "published": true,
+    "image": "poster-theory.webp",
+    "imageAlt": "Poster Theory storefront with a collage of printed posters",
+    "links": [
+      { "label": "Live site", "url": "https://postertheorystore.in/", "type": "live" }
+    ]
+  },
+  {
+    "id": "nblog",
+    "title": "NBlog",
+    "category": "Content management",
+    "description": "A collaborative blogging application where contributors submit drafts and owners review them before publication.",
+    "stack": ["C#", "ASP.NET Web Forms", "ADO.NET", "SQL Server"],
+    "artwork": "blog",
+    "published": true,
+    "image": "nblog-workspace.webp",
+    "imageAlt": "NBlog workspace for creating and collaborating on blog posts",
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/Blog_Management_System", "type": "source" }
+    ]
+  },
+  {
+    "id": "dapp",
+    "title": "Blockchain Messaging Dapp",
+    "category": "Web3 prototype",
+    "description": "A wallet-connected messaging prototype exploring how social interactions can be recorded through smart contracts.",
+    "stack": ["Next.js", "Solidity", "ethers.js", "Hardhat"],
+    "artwork": "network",
+    "published": true,
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/Dapp", "type": "source" }
+    ]
+  },
+  {
+    "id": "portfolio",
+    "published": false,
+    "title": "Personal Portfolio",
+    "category": "Creative development",
+    "description": "A personal website that brings my projects, experience, skills and certifications together.",
+    "stack": ["React", "TypeScript", "Vite"],
+    "artwork": "signal",
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/Portfolio", "type": "source" },
+      { "label": "Live site", "url": "https://bhavan-arimaan.vercel.app/", "type": "live" }
+    ]
+  }
+]

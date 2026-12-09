@@ -8,11 +8,9 @@ const sections = [
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
-  { id: "three-d", label: "3D Portfolio" },
   { id: "experience", label: "Experience" },
   { id: "achievements", label: "Achievements" },
   { id: "certifications", label: "Certifications" },
-  { id: "practice", label: "Practice" },
   { id: "research", label: "Research" },
   { id: "contact", label: "Contact" },
 ];
@@ -115,11 +113,11 @@ export function Navigation() {
               {label}
             </a>
           ))}
-          <a className="button button-primary mobile-download" href={site.resume} download="Bhavan_Arimaan_T_CV.pdf">
+          <a className="button button-primary mobile-download" href={site.resume} download={site.resumeFileName}>
             Download CV <Download size={16} aria-hidden="true" />
           </a>
         </nav>
-        <a className="button button-primary header-download" href={site.resume} download="Bhavan_Arimaan_T_CV.pdf">
+        <a className="button button-primary header-download" href={site.resume} download={site.resumeFileName}>
           Download CV <Download size={16} aria-hidden="true" />
         </a>
       </div>

@@ -1,4 +1,4 @@
-import resume from "../media/Bhavan_Arimaan_T.pdf";
+import resume from "../media/Bhavan_Arimaan_resume.pdf";
 
 export const site = {
   name: "Bhavan Arimaan",
@@ -9,5 +9,6 @@ export const site = {
   tryHackMe: "https://tryhackme.com/p/0xblackbird",
   portSwiggerAcademy: "https://portswigger.net/web-security",
   resume,
+  resumeFileName: "Bhavan_Arimaan_resume.pdf",
   threeDUrl: "https://bhavan-arimaan-3d.vercel.app/",
 };

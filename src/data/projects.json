@@ -1,8 +1,22 @@
 [
   {
+    "id": "nblog",
+    "title": "NBlog",
+    "category": "Software Engineering",
+    "description": "A collaborative blogging application where contributors submit drafts and owners review them before publication.",
+    "stack": ["C#", "ASP.NET Web Forms", "ADO.NET", "SQL Server"],
+    "artwork": "blog",
+    "published": true,
+    "image": "nblog-workspace.webp",
+    "imageAlt": "NBlog workspace for creating and collaborating on blog posts",
+    "links": [
+      { "label": "Source code", "url": "https://github.com/ARIMAAN/Blog_Management_System", "type": "source" }
+    ]
+  },
+  {
     "id": "tracehorizon",
     "title": "TraceHorizon",
-    "category": "Digital forensics",
+    "category": "Cybersecurity & Security Research",
     "description": "A stateless forensic workbench for triaging files, packet captures, and metadata in one interface.",
     "stack": ["JavaScript", "Kali Linux", "PCAP"],
     "artwork": "signal",
@@ -16,7 +30,7 @@
   {
     "id": "mora",
     "title": "MORA",
-    "category": "Full-stack development",
+    "category": "Software Engineering",
     "description": "A movie discovery demo with AI recommendations, a streaming-style catalogue, and embedded YouTube trailers.",
     "stack": ["React", "Go", "Gin", "MongoDB"],
     "artwork": "frames",
@@ -30,7 +44,7 @@
   {
     "id": "poster-theory",
     "title": "Poster Theory",
-    "category": "Freelance e-commerce",
+    "category": "Software Engineering",
     "description": "A freelance storefront for curated posters, custom prints, and online orders.",
     "stack": ["React", "TypeScript", "Express", "Razorpay"],
     "artwork": "dashboard",
@@ -42,23 +56,9 @@
     ]
   },
   {
-    "id": "nblog",
-    "title": "NBlog",
-    "category": "Content management",
-    "description": "A collaborative blogging application where contributors submit drafts and owners review them before publication.",
-    "stack": ["C#", "ASP.NET Web Forms", "ADO.NET", "SQL Server"],
-    "artwork": "blog",
-    "published": true,
-    "image": "nblog-workspace.webp",
-    "imageAlt": "NBlog workspace for creating and collaborating on blog posts",
-    "links": [
-      { "label": "Source code", "url": "https://github.com/ARIMAAN/Blog_Management_System", "type": "source" }
-    ]
-  },
-  {
     "id": "dapp",
-    "title": "Blockchain Messaging Dapp",
-    "category": "Web3 prototype",
+    "title": "Blockchain Messaging DApp",
+    "category": "Other Engineering & Creative Work",
     "description": "A wallet-connected messaging prototype exploring how social interactions can be recorded through smart contracts.",
     "stack": ["Next.js", "Solidity", "ethers.js", "Hardhat"],
     "artwork": "network",
@@ -68,10 +68,28 @@
     ]
   },
   {
+    "id": "esp32-rtos",
+    "title": "ESP32 / RTOS experiments",
+    "category": "Other Engineering & Creative Work",
+    "description": "An exploration of embedded programming and real-time operating systems on ESP32 microcontrollers.",
+    "stack": ["ESP32", "RTOS"],
+    "artwork": "signal",
+    "published": true
+  },
+  {
+    "id": "aegisscope",
+    "title": "AegisScope",
+    "category": "Cybersecurity & Security Research",
+    "description": "A concept for an OSINT search and analysis workspace for digital investigations.",
+    "stack": ["OSINT"],
+    "artwork": "shield",
+    "published": false
+  },
+  {
     "id": "portfolio",
     "published": false,
     "title": "Personal Portfolio",
-    "category": "Creative development",
+    "category": "Other Engineering & Creative Work",
     "description": "A personal website that brings my projects, experience, skills and certifications together.",
     "stack": ["React", "TypeScript", "Vite"],
     "artwork": "signal",

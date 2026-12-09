@@ -46,7 +46,7 @@ export function ProjectCard({ project }: { project: Project }) {
   ) : null;
 
   return (
-    <article className="project-card">
+    <article className="project-card" data-project-category={project.category}>
       <div className={`project-art project-art--${artwork}`}>
         {image ?? (
           <div className="art-scene" aria-hidden="true">

@@ -14,22 +14,10 @@ export const education = [
 
 export const skillCategories = [
   {
-    id: "security",
-    name: "Security & Offensive Security",
+    id: "development",
+    name: "Software Development",
     levels: [
-      {
-        name: "Intermediate",
-        skills: ["Ethical Hacking", "Penetration Testing", "Vulnerability Assessment", "Network Reconnaissance & Enumeration", "Network Traffic Analysis", "CTF Challenges"],
-      },
-      { name: "Basic", skills: ["Privilege Escalation", "Digital Forensics", "OSINT"] },
-    ],
-  },
-  {
-    id: "tools",
-    name: "Security Tools",
-    levels: [
-      { name: "Intermediate", skills: ["Kali Linux", "Nmap", "Burp Suite", "Wireshark", "Hydra", "John the Ripper"] },
-      { name: "Basic", skills: ["Metasploit", "Nessus", "CloudEnum"] },
+      { name: "Intermediate", skills: ["C#", "ASP.NET", "ADO.NET", "Microsoft SQL Server", "JavaScript", "Full-Stack Development"] },
     ],
   },
   {
@@ -37,7 +25,18 @@ export const skillCategories = [
     name: "Programming & Systems",
     levels: [
       { name: "Intermediate", skills: ["C", "C++", "Python", "Linux"] },
-      { name: "Basic", skills: ["Bash Scripting", "Java", "Assembly Language", "Low-Level System Analysis"] },
+      { name: "Basic", skills: ["Bash Scripting", "Assembly Language", "Low-Level System Analysis"] },
+    ],
+  },
+  {
+    id: "security",
+    name: "Security & Offensive Security",
+    levels: [
+      {
+        name: "Intermediate",
+        skills: ["Ethical Hacking", "Penetration Testing", "Vulnerability Assessment", "Network Traffic Analysis", "CTF Challenges"],
+      },
+      { name: "Basic", skills: ["Digital Forensics", "OSINT"] },
     ],
   },
   {
@@ -48,11 +47,11 @@ export const skillCategories = [
     ],
   },
   {
-    id: "development",
-    name: "Software Development",
+    id: "tools",
+    name: "Security Tools",
     levels: [
-      { name: "Intermediate", skills: ["C#", "ASP.NET", "ADO.NET", "SQL", "Microsoft SQL Server"] },
-      { name: "Basic", skills: ["JavaScript", "Full-Stack Development"] },
+      { name: "Intermediate", skills: ["Kali Linux", "Nmap", "Burp Suite", "Wireshark"] },
+      { name: "Basic", skills: ["Nessus"] },
     ],
   },
 ] as const;
@@ -61,7 +60,7 @@ export const experience = {
   title: "Software Engineer Trainee",
   company: "Novac Technology Solutions Pvt. Ltd.",
   period: "2025–2026",
-  description: "Developed and supported enterprise applications and backend APIs. Helped debug, test, and deploy applications with the engineering team.",
+  description: "Developed and supported enterprise .NET applications and backend APIs. Worked with the engineering team on debugging, testing, and deployments.",
   stack: ["C#", "ASP.NET", "ADO.NET", "SQL Server", "IIS"],
 };
 
@@ -245,6 +244,7 @@ export const researchInterests = [
   "Cloud security",
   "Reverse engineering",
   "Program analysis",
-  "Systems software",
-  "Secure software design",
+  "Binary analysis",
+  "System security",
+  "Applied cryptography",
 ];

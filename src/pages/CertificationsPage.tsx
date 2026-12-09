@@ -1,4 +1,4 @@
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Download } from "lucide-react";
 import { useLayoutEffect, useRef, useState } from "react";
 import { Link } from "wouter";
 import { CertificationFilters, CertificationList, type CertificationFilter } from "../components/CertificationList";
@@ -38,9 +38,12 @@ export default function CertificationsPage() {
       </header>
       <main className="section certifications-page" id="main-content" aria-labelledby="certifications-page-title" tabIndex={-1} ref={main}>
         <div className="shell">
-          <div className="section-heading certification-intro">
-            <SectionHeading as="h1" id="certifications-page-title" scramble>Certifications</SectionHeading>
-            <p>Professional learning &amp; credentials</p>
+          <div className="section-heading section-heading-row certification-intro">
+            <div>
+              <SectionHeading as="h1" id="certifications-page-title" scramble>Certifications</SectionHeading>
+              <p>Professional learning &amp; credentials</p>
+            </div>
+            <a className="text-link" href={site.resume} download={site.resumeFileName}><Download size={16} aria-hidden="true" /> Download CV</a>
           </div>
           <CertificationFilters selected={filter} onSelect={setFilter} />
           <p className="sr-only" role="status">{visibleCertificates.length} certificates shown</p>

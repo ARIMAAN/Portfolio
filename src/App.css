@@ -15,6 +15,7 @@
 
 .section-heading > p,
 .about-copy > p,
+.practice-section > p,
 .research-section p {
   max-width: 50ch;
   margin-top: .85rem;
@@ -325,7 +326,7 @@
 .hero-surname { color: var(--purple-deep); }
 
 .hero-description {
-  max-width: 40ch;
+  max-width: 48ch;
   margin-top: 1.45rem;
   color: var(--muted);
   font-size: clamp(1.02rem, 1.35vw, 1.2rem);
@@ -344,25 +345,90 @@
 
 .hero-visual {
   position: relative;
+  isolation: isolate;
   width: min(100%, 35rem);
   aspect-ratio: 1.065;
   justify-self: end;
 }
 
+.hero-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-backdrop::before {
+  position: absolute;
+  inset: -8%;
+  background: radial-gradient(ellipse at 52% 55%, #d2b0fa8c 0%, #e6d2fe70 43%, transparent 72%);
+  content: "";
+}
+
+.hero-halo {
+  position: absolute;
+  top: 53%;
+  left: 52%;
+  width: 80%;
+  aspect-ratio: 1;
+  border: 1px solid #aa84e0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 26% 18%, #f8efff, transparent 49%),
+    radial-gradient(ellipse at 78% 76%, #9e64e5a8, transparent 69%),
+    linear-gradient(145deg, #e1ccfa, #b790e9 92%);
+  box-shadow: inset 0 0 0 .45rem #f6eaff5e, 0 15px 48px #7e4cbc28;
+  transform: translate(-50%, -50%);
+  animation: halo-arrival .95s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.hero-halo::after {
+  position: absolute;
+  inset: -4.5%;
+  border: 1px solid #a276d75e;
+  border-radius: inherit;
+  content: "";
+}
+
+.hero-orbit {
+  position: absolute;
+  top: 55%;
+  left: 51%;
+  width: 106%;
+  height: 36%;
+  border: 1px solid #8656c093;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-21deg);
+  animation: orbit-arrival 1.3s .12s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.hero-orbit::after {
+  position: absolute;
+  bottom: 23%;
+  left: 7.5%;
+  width: .45rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #8351c9;
+  box-shadow: 0 0 0 .22rem #b48ce74a;
+  transform: translate(-50%, 50%);
+  content: "";
+}
+
 .hero-portrait {
   position: absolute;
-  inset: -7% -4% -12%;
+  inset: -1.5% 0 -6.5%;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
 }
 
 .hero-image {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
-  object-position: center 26%;
-  mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 78%, transparent 100%),
-    linear-gradient(to right, transparent, #000 11%, #000 89%, transparent);
-  mask-composite: intersect;
-  animation: portrait-float 4.8s ease-in-out both;
+  object-fit: contain;
+  mask-image: linear-gradient(#000 87%, transparent);
+  animation: portrait-arrival 4.4s ease-in-out both;
 }
 
 .hero-sparkle {
@@ -403,9 +469,19 @@
 
 .hero-scroll:hover span { background: var(--lavender); }
 
-@keyframes portrait-float {
-  0%, 100% { transform: translateY(0); }
-  46% { transform: translateY(-7px); }
+@keyframes portrait-arrival {
+  0% { opacity: .2; transform: translateY(14px); }
+  18% { opacity: 1; transform: translateY(0); }
+  58% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes halo-arrival {
+  from { opacity: .2; transform: translate(-50%, -50%) scale(.93); }
+}
+
+@keyframes orbit-arrival {
+  from { opacity: 0; transform: translate(-50%, -50%) rotate(-15deg); }
 }
 
 @keyframes sparkle-in {
@@ -559,6 +635,18 @@
   color: #21252d;
   box-shadow: 0 8px 26px #151b2408;
   transition: box-shadow .22s, transform .22s;
+}
+
+.project-card[data-project-category="Cybersecurity & Security Research"] {
+  --project-label-ink: #215a50;
+  --project-label-tint: #eaf5f0;
+  --project-label-border: #cce6db;
+}
+
+.project-card[data-project-category="Other Engineering & Creative Work"] {
+  --project-label-ink: #79501e;
+  --project-label-tint: #fbf2e4;
+  --project-label-border: #efdcc0;
 }
 
 .project-art {
@@ -1080,7 +1168,7 @@ body:has(.island-dialog[open]) { overflow: hidden; }
 .certification-intro { margin-bottom: 1.15rem; }
 .certification-intro .section-title { font-size: clamp(2.55rem, 4.5vw, 4rem); }
 .certification-intro .section-title::before { width: 2.9rem; background: #7442e3; }
-.certification-intro > p { margin-top: .45rem; color: #555a85; }
+.certification-intro p { margin-top: .45rem; color: #555a85; }
 
 .certification-filters {
   display: flex;
@@ -1548,10 +1636,9 @@ body:has(.island-dialog[open]) { overflow: hidden; }
   .hero-visual {
     width: min(100%, 28rem);
     justify-self: center;
-    margin-top: .1rem;
+    margin-top: .6rem;
   }
 
-  .hero-portrait { inset: -6% -3% -10%; }
   .hero-sparkle { right: 8%; }
   .hero-scroll { bottom: .24rem; }
 
@@ -1615,11 +1702,11 @@ body:has(.island-dialog[open]) { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal, .hero-portrait {
+  .reveal, .hero-backdrop, .hero-portrait {
     opacity: 1 !important;
     transform: none !important;
   }
 
-  .hero-image, .hero-sparkle { animation: none; }
+  .hero-image, .hero-halo, .hero-orbit, .hero-sparkle { animation: none; }
   .project-card:hover, .project-card:hover :is(.art-scene, .project-image) { transform: none; }
 }

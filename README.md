@@ -1,6 +1,6 @@
 # Bhavan Arimaan - Portfolio
 
-This repository contains my portfolio of software engineering and cybersecurity projects, experience, and research interests.
+This portfolio brings together my software engineering work, hands-on cybersecurity practice, and academic interests in computer systems.
 
 Check my Portfolio https://bhavan-arimaan.vercel.app/
 
@@ -18,6 +18,8 @@ The light lavender layout and hero portrait come from `NewLook`. The hero name a
 
 Open [src/data/projects.json](src/data/projects.json). Reorder the records to change the card order. Set `published` to `true` to show a project and `false` to keep it as a draft. Each record uses a unique `id`, a `title`, a `category`, a `description`, and a `stack` array. The catalog is loaded locally, and More projects on GitHub opens the public repositories tab.
 
+The project labels are `Software Engineering`, `Cybersecurity & Security Research`, and `Other Engineering & Creative Work`.
+
 Put project covers in [public/project-images](public/project-images). Set `image` to the filename, including the extension, and write a short `imageAlt` description. Landscape WebP, PNG, or JPEG images work well. The included covers use project screenshots and illustrations. Projects can also use the `artwork` styles `shield`, `play`, `blog`, `signal`, `dashboard`, `network`, and `frames` as a fallback.
 
 Add public repository, demo, or documentation URLs under `links`. This record shows the editable fields.
@@ -26,7 +28,7 @@ Add public repository, demo, or documentation URLs under `links`. This record sh
 {
   "id": "poster-theory",
   "title": "Poster Theory",
-  "category": "Freelance e-commerce",
+  "category": "Software Engineering",
   "description": "A freelance storefront for curated posters, custom prints, and online orders.",
   "stack": ["React", "TypeScript", "Express", "Razorpay"],
   "published": true,

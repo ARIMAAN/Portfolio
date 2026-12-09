@@ -11,7 +11,7 @@ export function Skills() {
       <div className="shell">
         <Reveal className="section-heading">
           <SectionHeading id="skills-title" scramble>Skills</SectionHeading>
-          <p>Languages, frameworks, and tools I use for development and security work.</p>
+          <p>Technologies and techniques I use to build applications, study computer systems, and practice cybersecurity.</p>
         </Reveal>
         <div className="skill-grid">
           {skillCategories.map(({ id, name, levels }, index) => {

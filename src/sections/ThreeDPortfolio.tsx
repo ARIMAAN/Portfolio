@@ -17,7 +17,7 @@ export function ThreeDPortfolio() {
           <div className="island-copy">
             <p className="island-label"><Box size={16} aria-hidden="true" /> Signal Island</p>
             <SectionHeading id="island-title" scramble>3D portfolio</SectionHeading>
-            <p>A walkable island where my work, research interests, and experiments become places to explore.</p>
+            <p>An interactive 3D project that brings my work and research interests into a walkable island.</p>
             {site.threeDUrl ? (
               <a className="button button-primary" href={site.threeDUrl} target="_blank" rel="noopener noreferrer">Explore 3D portfolio <ArrowUpRight size={17} aria-hidden="true" /></a>
             ) : (

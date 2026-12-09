@@ -14,6 +14,7 @@ export function Practice() {
   return (
     <section className="practice-section" id="practice" aria-labelledby="practice-title">
       <SectionHeading id="practice-title" scramble>Hands-on practice</SectionHeading>
+      <p>I work through practical security labs and take part in capture-the-flag competitions.</p>
       <Reveal className="practice-card">
         <div className="practice-header">
           <div className="practice-identity">
@@ -42,7 +43,7 @@ export function Practice() {
                 <span>PortSwigger Web Security Academy</span> <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </h3>
-            <p>In progress</p>
+            <p>Web security labs · In progress</p>
           </div>
         </div>
       </Reveal>

@@ -8,7 +8,6 @@ import { Contact } from "./Contact";
 const portfolioLinks = [
   { label: "Projects", href: "#projects" },
   { label: "Certifications", href: "#certifications" },
-  { label: "Practice", href: "#practice" },
   { label: "Research", href: "#research" },
 ];
 

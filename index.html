@@ -12,6 +12,67 @@
     <meta property="og:description" content="Explore my software projects, cybersecurity practice, and academic interests in computer systems." />
     <meta property="og:type" content="website" />
 
+    <style>
+      #site-preloader {
+        position: fixed;
+        z-index: 50;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(ellipse at center, #eee2ff 0%, #faf8ff 66%);
+        transition: opacity .24s ease, visibility 0s linear .24s;
+        animation: preloader-timeout .24s ease 4s forwards;
+      }
+
+      #site-preloader[data-ready] {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .preloader-mark {
+        position: relative;
+        display: grid;
+        width: clamp(6.25rem, 24vw, 8.5rem);
+        aspect-ratio: 1;
+        place-items: center;
+        border: 1px solid #dbc6f6;
+        border-radius: 50%;
+        background: #ffffffb3;
+        box-shadow: 0 12px 40px #6425c719;
+      }
+
+      .preloader-mark::after {
+        position: absolute;
+        inset: -1px;
+        border: 2px solid transparent;
+        border-top-color: #6425c7;
+        border-radius: inherit;
+        animation: preloader-spin .92s linear infinite;
+        content: "";
+      }
+
+      .preloader-mark img {
+        display: block;
+        width: 56%;
+        height: auto;
+      }
+
+      @keyframes preloader-spin {
+        to { transform: rotate(1turn); }
+      }
+
+      @keyframes preloader-timeout {
+        to { opacity: 0; visibility: hidden; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #site-preloader { transition: none; animation-duration: .01ms; }
+        .preloader-mark::after { animation: none; }
+      }
+    </style>
+    <noscript><style>#site-preloader { display: none; }</style></noscript>
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +80,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&amp;display=swap" rel="stylesheet">
   </head>
   <body>
+    <div id="site-preloader" role="status" aria-label="Loading portfolio">
+      <span class="preloader-mark" aria-hidden="true">
+        <img src="/src/media/monogram.svg" width="50" height="34" alt="" fetchpriority="high" />
+      </span>
+    </div>
     <div id="root"></div>
+    <noscript><p>Enable JavaScript to view the portfolio.</p></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

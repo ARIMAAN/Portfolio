@@ -11,8 +11,18 @@ if (navigation?.type === 'reload' && pathname === '/' && hash) {
   window.history.replaceState(window.history.state, '', pathname + search)
 }
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const root = createRoot(document.getElementById('root')!)
+const introDelay = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ? 0
+  : Math.max(0, 420 - performance.now())
+
+function renderPortfolio() {
+  root.render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  )
+}
+
+if (introDelay > 0) window.setTimeout(renderPortfolio, introDelay)
+else renderPortfolio()
